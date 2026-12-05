@@ -9,7 +9,7 @@ import os
 import re
 from collections import defaultdict
 
-ROOT = r"D:\wenje-ma\isaac-four-souls"
+ROOT = r"D:\Documents\isaac-four-souls"
 
 TERMS = (
     "loot", "hp", "atk", "dice", "tap", "soul", "treasure", "damage", "room",

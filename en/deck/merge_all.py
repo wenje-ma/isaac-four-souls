@@ -10,7 +10,7 @@ import os
 
 from pypdf import PdfReader, PdfWriter
 
-base = r"D:\wenje-ma\isaac-four-souls\en\print"
+base = r"D:\Documents\isaac-four-souls\en\print"
 ORDER = ["character", "treasure", "monster", "loot", "room", "soul",
          "rule", "flip", "track", "token"]
 

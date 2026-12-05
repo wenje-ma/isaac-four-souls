@@ -10,8 +10,8 @@ renderer keys everything (CSV, sizes cache, tex, PDF) on the stack name.
 
 import csv, os, re, shutil, sys
 
-CN = r"D:\wenje-ma\isaac-four-souls\cn"
-DECK = r"D:\wenje-ma\isaac-four-souls\en\deck"
+CN = r"D:\Documents\isaac-four-souls\cn"
+DECK = r"D:\Documents\isaac-four-souls\en\deck"
 
 STACKS = [("cncharacter", "character"), ("cntreasure", "treasure"),
           ("cnmonster", "monster"), ("cnloot", "loot"), ("cnroom", "room"),

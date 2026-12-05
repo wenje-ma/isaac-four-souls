@@ -15,8 +15,8 @@ the CSV by hand.
 
 import csv, importlib.util, io, os, sys
 
-CN = r"D:\wenje-ma\isaac-four-souls\cn"
-DECK = r"D:\wenje-ma\isaac-four-souls\en\deck"
+CN = r"D:\Documents\isaac-four-souls\cn"
+DECK = r"D:\Documents\isaac-four-souls\en\deck"
 ZH = os.path.join(CN, "data", "zh")
 OUT = os.path.join(CN, "data", "translations.csv")
 

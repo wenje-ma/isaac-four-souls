@@ -9,7 +9,7 @@ through build_cn.punct() so the half-width / spacing rules hold.
 
 import csv, importlib.util, io, os
 
-CN = r"D:\wenje-ma\isaac-four-souls\cn"
+CN = r"D:\Documents\isaac-four-souls\cn"
 OUT = os.path.join(CN, "data", "translations.csv")
 ZH2 = os.path.join(CN, "data", "zh2")
 
